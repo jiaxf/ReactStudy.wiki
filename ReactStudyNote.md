@@ -64,7 +64,7 @@ React.createClass方法用于生成一个组件类。
 
 >组件的用户与原生的HTML标签一样，可以加入属性，组件的属性可以在组件类的this.props对象上获取
 
-**添加组件的属性，class属性需要写成className，for属性需要写成htmlFor，因为class和for是JavaScript的保留字**
+>**注：添加组件的属性，class属性需要写成className，for属性需要写成htmlFor，因为class和for是JavaScript的保留字**
 
 React组件的生命周期
 ========
